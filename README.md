@@ -16,3 +16,8 @@
 - 주소: `https://dongdongyee07.github.io/eden1894-img2/e/코드.webp` (예: `e/B01.webp`)
 - 전체 보기: https://dongdongyee07.github.io/eden1894-img2/e/ · 코드와 이름: `e/names.json`
 - 코드: A01~87 물품(39~66 플레이용 도구, 67~83 옷, 84~87 술·기호품) · B01~27 거대한 것 · CK 세계의 시계 · CB 분기 · CC 단서 · CP 통행증 · CX 축 · CM 동행 · CE 결말 · CH 거점의 큰 사건 · CS 작은 사건 · CF 전투 · CA 추가 장면(길들임·본거지·열차·생활·타이틀·사망·포로)
+
+## 도입부 웹툰 (확정 3차판)
+
+- 이어 보기: https://dongdongyee07.github.io/eden1894-img2/w/
+- 조각 주소: `https://dongdongyee07.github.io/eden1894-img2/w/intro_01.jpg` ~ `intro_08.jpg` (가로 800, 컷 사이에서만 자름)
