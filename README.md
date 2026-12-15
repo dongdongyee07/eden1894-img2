@@ -21,3 +21,4 @@
 
 - 이어 보기: https://dongdongyee07.github.io/eden1894-img2/w/
 - 조각 주소: `https://dongdongyee07.github.io/eden1894-img2/w/intro_01.jpg` ~ `intro_08.jpg` (가로 800, 컷 사이에서만 자름)
+- 축 웹툰(축을 고른 직후에만): `w/steel/`, `w/flesh/`, `w/reson/` · 조각 `w/steel_01.jpg`~`_03`, `w/flesh_01`~`_03`, `w/reson_01`~`_03`
