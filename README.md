@@ -20,7 +20,5 @@
 ## 도입부 웹툰 (확정 3차판)
 
 - 이어 보기: https://dongdongyee07.github.io/eden1894-img2/w/
-- 조각 주소: `https://dongdongyee07.github.io/eden1894-img2/w/intro_01.jpg` ~ `intro_11.jpg` (4차판: 책을 읽다 들어온 도입) (가로 800, 컷 사이에서만 자름)
-- 축 웹툰(축을 고른 직후에만): `w/steel/`, `w/flesh/`, `w/reson/` · 조각 `w/steel_01.jpg`~`_03`, `w/flesh_01`~`_03`, `w/reson_01`~`_03`
 - 야수 도감 표지 후보: `e/cover1.webp`(사슴뿔 두개골), `e/cover2.webp`(초록 가죽 수첩)
 - 시작 상황별 웹툰(책 도입 + 길목 + 유형지 + 첫 밤 + 축): `w/start_steel/`, `w/start_flesh/`, `w/start_reson/` 각 `01.jpg`~`14.jpg`
