@@ -23,3 +23,4 @@
 - 야수 도감 표지 후보: `e/cover1.webp`(사슴뿔 두개골), `e/cover2.webp`(초록 가죽 수첩)
 - 시작 상황별 웹툰(책 도입 + 길목 + 유형지 + 첫 밤 + 축): `w/start_steel/`, `w/start_flesh/`, `w/start_reson/` 각 `01.jpg`~`14.jpg`
 - 막 전환 웹툰 `w/act2/`~`w/act5/`, 결말 웹툰 `w/end1/`~`w/end7/` (각 `01.jpg`, `02.jpg`)
+- 동행 합류 웹툰 `w/join_ST|SV|BR|AK|LD|UL|KR/`, 통행증 실물 그림 `p/p1~p6.webp`
